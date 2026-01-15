@@ -1,0 +1,26 @@
+@import "tailwindcss";
+
+@theme {
+  --color-startup-teal: #03989e;
+  --color-startup-teal-dark: #027a7e;
+  --color-startup-text: #222222;
+  --color-startup-text-light: #555555;
+  --color-startup-bg: #f9f9f9;
+
+  --font-sans: 'Inter', sans-serif;
+}
+
+@layer base {
+  body {
+    @apply text-startup-text bg-white font-sans;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6 {
+    @apply font-bold;
+  }
+}
